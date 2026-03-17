@@ -1,6 +1,6 @@
 from task import add_task, list_tasks, complete_task, remove_task
 
-WELCOME_MESSAGE = "Welcome to Task Manager CLI! Nikila"
+WELCOME_MESSAGE = "Welcome to Task Manager CLI! asirindu"
 
 
 def show_help():
